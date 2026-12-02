@@ -166,10 +166,12 @@
   import { useI18n } from 'vue-i18n';
   import { useRoute } from 'vue-router';
 
+  import { useImageProxy } from '~/composables/useImageProxy';
   import { markdownToSafeHtml } from '~/utils/markdown';
 
   definePageMeta({ layout: 'default' });
   const runtimeConfig = useRuntimeConfig();
+  const proxiedImageUrl = useImageProxy();
 
   const S3_BASE_URL = runtimeConfig.public.apiUrl;
   const route = useRoute();
@@ -213,7 +215,10 @@
     {
       id: 'portant',
       title: "Laumond à l'espace Commines",
-      images: [`${S3_BASE_URL}/Deployments/00/10.jpg`, `${S3_BASE_URL}/Deployments/00/11.jpg`],
+      images: [
+        proxiedImageUrl(`${S3_BASE_URL}/Deployments/00/10.jpg`),
+        proxiedImageUrl(`${S3_BASE_URL}/Deployments/00/11.jpg`),
+      ],
       translations: {
         fr: '',
         en: '',
@@ -250,9 +255,9 @@
       id: 'concordance',
       title: "MétaHisme, une tentative d'élargissement des possibles",
       images: [
-        `${S3_BASE_URL}/Deployments/00/02.jpg`,
-        `${S3_BASE_URL}/Deployments/00/03.jpg`,
-        `${S3_BASE_URL}/Deployments/00/04.jpg`,
+        proxiedImageUrl(`${S3_BASE_URL}/Deployments/00/02.jpg`),
+        proxiedImageUrl(`${S3_BASE_URL}/Deployments/00/03.jpg`),
+        proxiedImageUrl(`${S3_BASE_URL}/Deployments/00/04.jpg`),
       ],
       translations: {
         fr: '',
@@ -273,7 +278,7 @@
     {
       id: 'aimants',
       title: 'Comme deux aimants',
-      images: [`${S3_BASE_URL}/Deployments/00/06.jpg`],
+      images: [proxiedImageUrl(`${S3_BASE_URL}/Deployments/00/06.jpg`)],
       translations: {
         fr: '',
         en: '',
@@ -297,7 +302,10 @@
     {
       id: 'advienne',
       title: "Afin qu'un jour advienne",
-      images: [`${S3_BASE_URL}/Archetypes/02/09.jpg`, `${S3_BASE_URL}/Archetypes/02/10.jpg`],
+      images: [
+        proxiedImageUrl(`${S3_BASE_URL}/Archetypes/02/09.jpg`),
+        proxiedImageUrl(`${S3_BASE_URL}/Archetypes/02/10.jpg`),
+      ],
       translations: {
         fr: '',
         en: '',

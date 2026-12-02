@@ -61,11 +61,13 @@
   import HomeBiographySection from '~/components/home/HomeBiographySection.vue';
   import HomeHero from '~/components/home/HomeHero.vue';
   import HomeMetahismSection from '~/components/home/HomeMetahismSection.vue';
+  import { useImageProxy } from '~/composables/useImageProxy';
 
   definePageMeta({ layout: 'default' });
 
   const route = useRoute();
   const { locale, t } = useI18n();
+  const proxiedImageUrl = useImageProxy();
   const { fetchTexts, getContent } = useSiteTexts();
 
   await useAsyncData('site-texts', () => fetchTexts());
@@ -147,7 +149,9 @@
         author:
           getContent('homepage_artwork_portant_author', locale.value) ??
           t('homepage.artwork_portant_author'),
-        imageUrl: 'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/10.jpg',
+        imageUrl: proxiedImageUrl(
+          'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/10.jpg'
+        ),
         link: artworksLink,
       },
       {
@@ -158,7 +162,9 @@
         author:
           getContent('homepage_artwork_concordance_author', locale.value) ??
           t('homepage.artwork_concordance_author'),
-        imageUrl: 'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/03.jpg',
+        imageUrl: proxiedImageUrl(
+          'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/03.jpg'
+        ),
         link: artworksLink,
       },
       {
@@ -169,7 +175,9 @@
         author:
           getContent('homepage_artwork_mobile_author', locale.value) ??
           t('homepage.artwork_mobile_author'),
-        imageUrl: 'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/06.jpg',
+        imageUrl: proxiedImageUrl(
+          'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/06.jpg'
+        ),
         link: artworksLink,
       },
     ];
@@ -186,7 +194,9 @@
         excerpt:
           getContent('homepage_analysis_portant_excerpt', locale.value) ??
           t('homepage.analysis_portant_excerpt'),
-        imageUrl: 'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/10.jpg',
+        imageUrl: proxiedImageUrl(
+          'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/10.jpg'
+        ),
         link: buildLink('portant'),
       },
       {
@@ -196,7 +206,9 @@
         excerpt:
           getContent('homepage_analysis_concordance_excerpt', locale.value) ??
           t('homepage.analysis_concordance_excerpt'),
-        imageUrl: 'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/02.jpg',
+        imageUrl: proxiedImageUrl(
+          'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/02.jpg'
+        ),
         link: buildLink('concordance'),
       },
     ];
