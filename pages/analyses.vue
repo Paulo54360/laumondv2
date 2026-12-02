@@ -161,7 +161,6 @@
 </template>
 
 <script setup lang="ts">
-  import { useRuntimeConfig } from 'nuxt/app';
   import { ref, computed, watch } from 'vue';
   import { useI18n } from 'vue-i18n';
   import { useRoute } from 'vue-router';
