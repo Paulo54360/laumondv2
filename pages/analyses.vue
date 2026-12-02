@@ -169,10 +169,7 @@
   import { markdownToSafeHtml } from '~/utils/markdown';
 
   definePageMeta({ layout: 'default' });
-  const runtimeConfig = useRuntimeConfig();
-  const proxiedImageUrl = useImageProxy();
 
-  const S3_BASE_URL = runtimeConfig.public.apiUrl;
   const route = useRoute();
   const { locale, t } = useI18n();
   const { fetchTexts, getContent } = useSiteTexts();
@@ -214,10 +211,7 @@
     {
       id: 'portant',
       title: "Laumond à l'espace Commines",
-      images: [
-        proxiedImageUrl(`${S3_BASE_URL}/Deployments/00/10.jpg`),
-        proxiedImageUrl(`${S3_BASE_URL}/Deployments/00/11.jpg`),
-      ],
+      images: ['/api/media/Deployments/le-portant-524c-espace-commines-pari.webp'],
       translations: {
         fr: '',
         en: '',
@@ -254,9 +248,9 @@
       id: 'concordance',
       title: "MétaHisme, une tentative d'élargissement des possibles",
       images: [
-        proxiedImageUrl(`${S3_BASE_URL}/Deployments/00/02.jpg`),
-        proxiedImageUrl(`${S3_BASE_URL}/Deployments/00/03.jpg`),
-        proxiedImageUrl(`${S3_BASE_URL}/Deployments/00/04.jpg`),
+        '/api/media/Deployments/concordance-universelle-2022.webp',
+        '/api/media/Deployments/concordance-universelle-2022-2.webp',
+        '/api/media/Deployments/concordance-universelle-2022-3.webp',
       ],
       translations: {
         fr: '',
@@ -277,7 +271,7 @@
     {
       id: 'aimants',
       title: 'Comme deux aimants',
-      images: [proxiedImageUrl(`${S3_BASE_URL}/Deployments/00/06.jpg`)],
+      images: ['/api/media/Deployments/le-mobile-d-ouverture-des-univers-pa.webp'],
       translations: {
         fr: '',
         en: '',
@@ -302,8 +296,8 @@
       id: 'advienne',
       title: "Afin qu'un jour advienne",
       images: [
-        proxiedImageUrl(`${S3_BASE_URL}/Archetypes/02/09.jpg`),
-        proxiedImageUrl(`${S3_BASE_URL}/Archetypes/02/10.jpg`),
+        '/api/media/Archetypes/le-grand-mikado-de-la-pensee.webp',
+        '/api/media/Archetypes/le-grand-mikado-de-la-pensee-2.webp',
       ],
       translations: {
         fr: '',

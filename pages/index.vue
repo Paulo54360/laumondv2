@@ -66,7 +66,6 @@
 
   const route = useRoute();
   const { locale, t } = useI18n();
-  const proxiedImageUrl = useImageProxy();
   const { fetchTexts, getContent } = useSiteTexts();
 
   await useAsyncData('site-texts', () => fetchTexts());
@@ -148,9 +147,7 @@
         author:
           getContent('homepage_artwork_portant_author', locale.value) ??
           t('homepage.artwork_portant_author'),
-        imageUrl: proxiedImageUrl(
-          'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/10.jpg'
-        ),
+        imageUrl: '/api/media/Deployments/le-portant-524c-espace-commines-pari.webp',
         link: artworksLink,
       },
       {
@@ -161,9 +158,7 @@
         author:
           getContent('homepage_artwork_concordance_author', locale.value) ??
           t('homepage.artwork_concordance_author'),
-        imageUrl: proxiedImageUrl(
-          'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/03.jpg'
-        ),
+        imageUrl: '/api/media/Deployments/concordance-universelle-2022.webp',
         link: artworksLink,
       },
       {
@@ -174,9 +169,7 @@
         author:
           getContent('homepage_artwork_mobile_author', locale.value) ??
           t('homepage.artwork_mobile_author'),
-        imageUrl: proxiedImageUrl(
-          'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/06.jpg'
-        ),
+        imageUrl: '/api/media/Deployments/le-mobile-d-ouverture-des-univers-pa.webp',
         link: artworksLink,
       },
     ];
@@ -193,9 +186,7 @@
         excerpt:
           getContent('homepage_analysis_portant_excerpt', locale.value) ??
           t('homepage.analysis_portant_excerpt'),
-        imageUrl: proxiedImageUrl(
-          'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/10.jpg'
-        ),
+        imageUrl: '/api/media/Deployments/le-portant-524c-espace-commines-pari.webp',
         link: buildLink('portant'),
       },
       {
@@ -205,9 +196,7 @@
         excerpt:
           getContent('homepage_analysis_concordance_excerpt', locale.value) ??
           t('homepage.analysis_concordance_excerpt'),
-        imageUrl: proxiedImageUrl(
-          'https://plaumondpicture.s3.eu-west-3.amazonaws.com/Deployments/00/02.jpg'
-        ),
+        imageUrl: '/api/media/Deployments/concordance-universelle-2022.webp',
         link: buildLink('concordance'),
       },
     ];
