@@ -247,9 +247,9 @@
       id: 'concordance',
       title: "MétaHisme, une tentative d'élargissement des possibles",
       images: [
-        '/api/media/Deployments/concordance-universelle-2022.webp',
         '/api/media/Deployments/concordance-universelle-2022-2.webp',
         '/api/media/Deployments/concordance-universelle-2022-3.webp',
+        '/api/media/Deployments/concordance-universelle-2022-4.webp',
       ],
       translations: {
         fr: '',
@@ -270,7 +270,7 @@
     {
       id: 'aimants',
       title: 'Comme deux aimants',
-      images: ['/api/media/Deployments/le-mobile-d-ouverture-des-univers-pa.webp'],
+      images: ['/api/media/Deployments/le-mobile-d-ouverture-des-univers-pa-421.webp'],
       translations: {
         fr: '',
         en: '',

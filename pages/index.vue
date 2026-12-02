@@ -158,7 +158,7 @@
         author:
           getContent('homepage_artwork_concordance_author', locale.value) ??
           t('homepage.artwork_concordance_author'),
-        imageUrl: '/api/media/Deployments/concordance-universelle-2022.webp',
+        imageUrl: '/api/media/Deployments/concordance-universelle-2022-3.webp',
         link: artworksLink,
       },
       {
@@ -169,7 +169,7 @@
         author:
           getContent('homepage_artwork_mobile_author', locale.value) ??
           t('homepage.artwork_mobile_author'),
-        imageUrl: '/api/media/Deployments/le-mobile-d-ouverture-des-univers-pa.webp',
+        imageUrl: '/api/media/Deployments/le-mobile-d-ouverture-des-univers-pa-421.webp',
         link: artworksLink,
       },
     ];
@@ -196,7 +196,7 @@
         excerpt:
           getContent('homepage_analysis_concordance_excerpt', locale.value) ??
           t('homepage.analysis_concordance_excerpt'),
-        imageUrl: '/api/media/Deployments/concordance-universelle-2022.webp',
+        imageUrl: '/api/media/Deployments/concordance-universelle-2022-2.webp',
         link: buildLink('concordance'),
       },
     ];
