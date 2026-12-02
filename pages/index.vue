@@ -61,7 +61,6 @@
   import HomeBiographySection from '~/components/home/HomeBiographySection.vue';
   import HomeHero from '~/components/home/HomeHero.vue';
   import HomeMetahismSection from '~/components/home/HomeMetahismSection.vue';
-  import { useImageProxy } from '~/composables/useImageProxy';
 
   definePageMeta({ layout: 'default' });
 

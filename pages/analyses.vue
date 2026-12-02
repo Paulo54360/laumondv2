@@ -166,7 +166,6 @@
   import { useI18n } from 'vue-i18n';
   import { useRoute } from 'vue-router';
 
-  import { useImageProxy } from '~/composables/useImageProxy';
   import { markdownToSafeHtml } from '~/utils/markdown';
 
   definePageMeta({ layout: 'default' });
