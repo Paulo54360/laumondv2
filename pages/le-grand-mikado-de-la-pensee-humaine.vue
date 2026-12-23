@@ -1,16 +1,35 @@
 <!-- eslint-disable vue/multi-word-component-names -->
 <template>
   <div class="grand-mikado-page">
-    <section class="page-gallery" aria-label="Affiche en plein écran">
-      <figure class="gallery-figure">
-        <picture class="gallery-picture">
-          <img
-            :src="posterSrc"
-            :alt="pageTitle"
-            class="gallery-image gallery-image--mobile-rotated"
-          />
-        </picture>
-      </figure>
+    <header class="exhibition-header">
+      <h1 class="exhibition-title">{{ pageTitle }}</h1>
+      <p class="exhibition-info">
+        {{ t('grandMikado.exhibitionInfo') }}
+        <strong>{{ t('grandMikado.exhibitionDates') }}</strong>
+      </p>
+
+      <div v-if="status === 'upcoming'" class="exhibition-countdown" role="timer">
+        <p class="countdown-label">{{ t('grandMikado.countdown.label') }}</p>
+        <ul class="countdown-units">
+          <li v-for="unit in units" :key="unit.key" class="countdown-unit">
+            <span class="countdown-value">{{ unit.value }}</span>
+            <span class="countdown-name">{{ t(`grandMikado.countdown.${unit.key}`) }}</span>
+          </li>
+        </ul>
+      </div>
+      <p v-else class="countdown-label">{{ t(`grandMikado.countdown.${status}`) }}</p>
+    </header>
+
+    <section class="exhibition-posters">
+      <img
+        v-for="poster in posters"
+        :key="poster.src"
+        :src="poster.src"
+        :alt="t(poster.altKey)"
+        class="exhibition-poster"
+        width="1051"
+        height="1642"
+      />
     </section>
   </div>
 </template>
@@ -19,15 +38,19 @@
   import { computed } from 'vue';
   import { useI18n } from 'vue-i18n';
 
+  import { useExhibitionCountdown } from '~/composables/useExhibitionCountdown';
   import { useImageProxy } from '~/composables/useImageProxy';
 
   definePageMeta({ layout: 'default' });
 
   const { t } = useI18n();
   const proxify = useImageProxy();
+  const { status, units } = useExhibitionCountdown();
 
-  // Affiche "affiche mikado" du dossier S3 "autres"
-  const posterSrc = proxify('autres/affiche-mikado.webp');
+  const posters = [
+    { src: proxify('autres/affiche-mikado-recto.webp'), altKey: 'grandMikado.posterFrontAlt' },
+    { src: proxify('autres/affiche-mikado-verso.webp'), altKey: 'grandMikado.posterBackAlt' },
+  ];
 
   const pageTitle = computed(() => t('grandMikado.pageTitle'));
 

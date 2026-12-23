@@ -9,10 +9,23 @@
     "metahism": "Metahism"
   },
   "grandMikado": {
-    "pageTitle": "The Great Mikado of Human Thought",
+    "pageTitle": "Le grand Mikado de la pensée humaine",
     "workTitle": "So that one day comes",
     "summary": "Critical analysis and immersive augmented-reality installation.",
-    "backToAnalyses": "Back to analyses"
+    "backToAnalyses": "Back to analyses",
+    "exhibitionInfo": "Verrière Mirat, Ussac (France)",
+    "exhibitionDates": "1 February – 31 March 2027",
+    "countdown": {
+      "label": "Exhibition opens in",
+      "days": "days",
+      "hours": "hours",
+      "minutes": "minutes",
+      "seconds": "seconds",
+      "open": "The exhibition is open",
+      "closed": "The exhibition has ended"
+    },
+    "posterFrontAlt": "Patrick Laumond exhibition poster: Le grand Mikado de la pensée humaine",
+    "posterBackAlt": "Patrick Laumond invites you on Thursday 4 February 2027, 7 pm to 10 pm, Verrière Mirat, Ussac"
   },
   "MétaHisme": {
     "Titre": "Undeclared* declaration of MetaHism",
@@ -61,7 +74,7 @@
     "Texte9AQJA": "because they have \"many things in their head, or around them, or in the workshop,\" all things that are present on the canvas, as images, whether real or virtual, \"so much so that the painter does not need to fill the blank space, but empty, declutter and clean it.\"¹",
     "Texte10AQJA": "The color red is that of danger, excitement, as well as the vital principle itself.",
     "Texte11AQJA": "Because, above and beyond violence, red also evokes sexuality, passion, everything that is connected with the living.",
-    "Texte12AQJA": "Patrick Laumond's work \"The Great Mikado of Human Thought,\" is formally similar to a giant game of Mikado (pick-up sticks) integrated within an immersive, augmented reality installation.",
+    "Texte12AQJA": "Patrick Laumond's work \"Le grand Mikado de la pensée humaine,\" is formally similar to a giant game of Mikado (pick-up sticks) integrated within an immersive, augmented reality installation.",
     "Texte13AQJA": "The Mikado is presented like an ancestral game of skill using sticks, the simplicity of which has allowed it to spread to around the world, in multiple variations.",
     "Texte14AQJA": "It even seems that a description of this game appears in Buddhist writings from the 5th century BCE.",
     "Texte15AQJA": "Here, in Patrick Laumond's work, the sticks, now 25 white rods, stay interlocked and superimposed with one another in an unstable equilibrium between two white walls.",
@@ -76,7 +89,7 @@
     "Texte24AQJA": "We have drawn the line,",
     "Texte25AQJA": "We have left it vacant,",
     "Texte26AQJA": "So that one day comes.²",
-    "Texte27AQJA": "On another level \"The Grand Mikado of Human Thought\" also suggests the notion of quantum superposition.",
+    "Texte27AQJA": "On another level \"Le grand Mikado de la pensée humaine\" also suggests the notion of quantum superposition.",
     "Texte28AQJA": "As Serge Haroche indicated in his inaugural lesson at the Collège de France, \"to access this description, it is necessary to immerse one's self in the mathematical structure of the theory, which is of great elegance and beautiful simplicity.",
     "Texte29AQJA": "A new reasoning, different from that of the classical world, but perfectly coherent, is unveiled.",
     "Texte30AQJA": "However, to access this simplicity we need to make a significant effort at abstraction.\"",
@@ -245,7 +258,7 @@
       "metahism": "Metahism",
       "artworks": "Artworks",
       "analyses": "Analyses",
-      "mikado": "The Great Mikado"
+      "mikado": "Le grand Mikado"
     }
   },
   "gallery": {

@@ -1,51 +1,89 @@
 .grand-mikado-page {
-  position: relative;
-  min-height: 100vh;
-  background: #f7f7f4;
-  scroll-snap-type: y mandatory;
-  margin-top: -2rem;
+  // Bordeaux de l'affiche imprimée
+  --poster-ink: #73002e;
 
-  .page-gallery {
+  min-height: 100vh;
+  margin-top: -2rem;
+  padding: 4rem 1.5rem;
+  background: #f7f7f4;
+  color: var(--poster-ink);
+
+  .exhibition-header {
+    text-align: center;
+  }
+
+  .exhibition-title {
+    margin: 0 0 1rem;
+    font-size: clamp(1.6rem, 4vw, 2.75rem);
+    font-weight: 500;
+    line-height: 1.2;
+    text-transform: none;
+  }
+
+  .exhibition-info {
+    margin: 0 0 2rem;
+    font-size: 1.1rem;
+    line-height: 1.5;
+
+    strong {
+      display: block;
+      font-weight: 600;
+    }
+  }
+
+  .countdown-label {
+    margin: 0 0 0.75rem;
+    font-size: 1.1rem;
+  }
+
+  .countdown-units {
+    display: flex;
+    justify-content: center;
+    gap: clamp(1rem, 5vw, 3rem);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .countdown-unit {
     display: flex;
     flex-direction: column;
-    width: 100%;
+    min-width: 3.75rem;
   }
 
-  .gallery-figure {
-    position: relative;
-    margin: 0;
-    width: 100%;
-    min-height: 100vh;
-    height: 100vh;
-    scroll-snap-align: start;
-    overflow: hidden;
-    background: #fbfbf8;
+  .countdown-value {
+    font-size: clamp(2.25rem, 8vw, 4.5rem);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
   }
 
-  .gallery-picture {
+  .countdown-name {
+    font-size: 0.875rem;
+  }
+
+  .exhibition-posters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 3rem auto 0;
+  }
+
+  .exhibition-poster {
     display: block;
     width: 100%;
-    height: 100%;
-  }
-
-  .gallery-image {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center center;
+    height: auto;
+    background: #fff;
   }
 
   @media (max-width: 768px) {
-    .gallery-image--mobile-rotated {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 100vh;
-      height: 100vw;
-      transform: translate(-50%, -50%) rotate(90deg);
-      object-fit: cover;
-      object-position: center center;
+    padding: 2.5rem 1rem;
+
+    .exhibition-posters {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin-top: 2rem;
     }
   }
 }

@@ -7,6 +7,7 @@ import { useLocalePath, useNuxtApp, useSwitchLocalePath } from '#imports';
 
 import { isSecretPhrase } from '../utils/easterEgg';
 import { easterEggVideoOpen } from '../utils/easterEggState';
+import { EXHIBITION_START } from '../utils/exhibition';
 
 export interface IUseNavbarReturn {
   isScrolled: Ref<boolean>;
@@ -145,8 +146,7 @@ export function useNavbar(): IUseNavbarReturn {
   };
 
   const updateCountdown = (): void => {
-    // 1 février 2027
-    const target = new Date('2027-02-01T00:00:00').getTime();
+    const target = EXHIBITION_START.getTime();
     const now = new Date().getTime();
     const diff = target - now;
 

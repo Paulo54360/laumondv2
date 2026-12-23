@@ -12,7 +12,20 @@
     "pageTitle": "Le grand Mikado de la pensée humaine",
     "workTitle": "Afin qu'un jour advienne",
     "summary": "Analyse critique et installation immersive à réalité augmentée.",
-    "backToAnalyses": "Retour aux analyses"
+    "backToAnalyses": "Retour aux analyses",
+    "exhibitionInfo": "Verrière Mirat, Ussac",
+    "exhibitionDates": "1er février – 31 mars 2027",
+    "countdown": {
+      "label": "Ouverture de l'exposition dans",
+      "days": "jours",
+      "hours": "heures",
+      "minutes": "minutes",
+      "seconds": "secondes",
+      "open": "L'exposition est ouverte",
+      "closed": "L'exposition est terminée"
+    },
+    "posterFrontAlt": "Affiche de l'exposition Patrick Laumond : Le grand Mikado de la pensée humaine",
+    "posterBackAlt": "Patrick Laumond vous convie jeudi 4 février 2027, de 19h à 22h, Verrière Mirat, Ussac"
   },
   "MétaHisme": {
     "Titre": "Déclaration non manifestée* du MétaHisme",
