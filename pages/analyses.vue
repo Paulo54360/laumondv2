@@ -495,7 +495,8 @@
     .main-image {
       width: 100%;
       height: 434px;
-      object-fit: cover;
+      object-fit: contain;
+      background-color: var(--color-border);
       cursor: pointer;
       transition: transform 0.3s ease;
       box-shadow: none;
