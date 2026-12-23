@@ -6,7 +6,7 @@ type Body = {
 };
 
 export default defineEventHandler(async (event) => {
-  await requireAdminUser(event);
+  const user = await requireAdminUser(event);
 
   const slug = getRouterParam(event, 'slug');
   if (!slug?.trim()) {
@@ -38,7 +38,7 @@ export default defineEventHandler(async (event) => {
 
   const updatePayload: Record<string, unknown> = {
     updated_at: new Date().toISOString(),
-    updated_by: userData.user.id,
+    updated_by: user.id,
   };
 
   if (contentFr !== undefined) {
