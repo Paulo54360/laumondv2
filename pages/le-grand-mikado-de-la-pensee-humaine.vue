@@ -20,6 +20,18 @@
       <p v-else class="countdown-label">{{ t(`grandMikado.countdown.${status}`) }}</p>
     </header>
 
+    <section class="exhibition-banners">
+      <img
+        v-for="banner in banners"
+        :key="banner.src"
+        :src="banner.src"
+        :alt="t(banner.altKey)"
+        class="exhibition-poster"
+        width="2000"
+        height="1412"
+      />
+    </section>
+
     <section class="exhibition-posters">
       <img
         v-for="poster in posters"
@@ -46,6 +58,11 @@
   const { t } = useI18n();
   const proxify = useImageProxy();
   const { status, units } = useExhibitionCountdown();
+
+  const banners = [
+    { src: '/images/expo/affiche-oeuvre-cassee-verte.jpg', altKey: 'grandMikado.bannerGreenAlt' },
+    { src: '/images/expo/affiche-mikado-rouge.jpg', altKey: 'grandMikado.bannerRedAlt' },
+  ];
 
   const posters = [
     { src: proxify('autres/affiche-mikado-recto.webp'), altKey: 'grandMikado.posterFrontAlt' },

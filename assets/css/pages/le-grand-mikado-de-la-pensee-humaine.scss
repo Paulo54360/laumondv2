@@ -62,12 +62,20 @@
     font-size: 0.875rem;
   }
 
+  .exhibition-banners,
   .exhibition-posters {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 2rem;
     max-width: 1100px;
     margin: 3rem auto 0;
+  }
+
+  .exhibition-banners {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .exhibition-posters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .exhibition-poster {
@@ -80,10 +88,14 @@
   @media (max-width: 768px) {
     padding: 2.5rem 1rem;
 
+    .exhibition-banners,
     .exhibition-posters {
-      grid-template-columns: 1fr;
       gap: 1rem;
       margin-top: 2rem;
+    }
+
+    .exhibition-posters {
+      grid-template-columns: 1fr;
     }
   }
 }

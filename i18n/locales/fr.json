@@ -24,6 +24,8 @@
       "open": "L'exposition est ouverte",
       "closed": "L'exposition est terminée"
     },
+    "bannerGreenAlt": "Affiche de l'exposition Patrick Laumond à la Verrière Mirat : œuvre cassée, texte vert",
+    "bannerRedAlt": "Affiche de l'exposition Patrick Laumond à la Verrière Mirat : le Mikado, texte rouge",
     "posterFrontAlt": "Affiche de l'exposition Patrick Laumond : Le grand Mikado de la pensée humaine",
     "posterBackAlt": "Patrick Laumond vous convie jeudi 4 février 2027, de 19h à 22h, Verrière Mirat, Ussac"
   },
