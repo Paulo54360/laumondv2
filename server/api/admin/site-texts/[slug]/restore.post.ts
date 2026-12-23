@@ -1,5 +1,5 @@
 export default defineEventHandler(async (event) => {
-  await requireAdminUser(event);
+  const user = await requireAdminUser(event);
 
   const slug = getRouterParam(event, 'slug');
   if (!slug?.trim()) {
@@ -43,7 +43,7 @@ export default defineEventHandler(async (event) => {
         content_fr: lastHistory.content_fr,
         content_en: lastHistory.content_en,
         updated_at: new Date().toISOString(),
-        updated_by: userData.user.id,
+        updated_by: user.id,
       })
       .eq('id', existing.id);
 
@@ -59,7 +59,7 @@ export default defineEventHandler(async (event) => {
       content_fr: lastHistory.content_fr,
       content_en: lastHistory.content_en,
       updated_at: new Date().toISOString(),
-      updated_by: userData.user.id,
+      updated_by: user.id,
     });
 
     if (insertError) {
