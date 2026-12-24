@@ -34,10 +34,8 @@
 
     <section class="exhibition-posters">
       <img
-        v-for="poster in posters"
-        :key="poster.src"
-        :src="poster.src"
-        :alt="t(poster.altKey)"
+        :src="invitationPoster"
+        :alt="t('grandMikado.posterBackAlt')"
         class="exhibition-poster"
         width="1051"
         height="1642"
@@ -64,10 +62,7 @@
     { src: '/images/expo/affiche-mikado-rouge.jpg', altKey: 'grandMikado.bannerRedAlt' },
   ];
 
-  const posters = [
-    { src: proxify('autres/affiche-mikado-recto.webp'), altKey: 'grandMikado.posterFrontAlt' },
-    { src: proxify('autres/affiche-mikado-verso.webp'), altKey: 'grandMikado.posterBackAlt' },
-  ];
+  const invitationPoster = proxify('autres/affiche-mikado-verso.webp');
 
   const pageTitle = computed(() => t('grandMikado.pageTitle'));
 
